@@ -1,0 +1,6 @@
+{
+  "name": "Nailed by ASL",
+  "description": "High-end editorial nail salon portfolio and multi-step booking engine for Nailed by ASL in Erith, Bexley",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
